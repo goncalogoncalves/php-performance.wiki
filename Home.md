@@ -1,1 +1,1 @@
-Welcome to the php-performance wiki!
+Check the How to use page!
